@@ -75,16 +75,15 @@ OSINT references and practical investigation resources for research and security
 
 ## 🔐 About BettyCoder
 
-```python
-bettycoder = {
-    "focus"      : ["SOC", "Cybersecurity Investigation", "Blue Team", "GRC"],
-    "education"  : "M.S. Cybersecurity @ WGU",
-    "certs"      : ["CompTIA CySA+", "ISC² CC", "PenTest+ (in progress)"],
-    "background" : ["Web Development", "Graphic Design", "Fraud / Identity Investigation"],
-    "labs"       : ["Kali Linux", "Hack The Box", "TryHackMe", "WGU Cybersecurity Labs"],
-    "currently"  : "Building hands-on security projects and documenting what I learn"
-}
-```
+Hey, I'm BettyCoder 👋
+
+**Governance, Risk & Compliance (GRC) | Control Verification | Access Governance & Technical Documentation**
+
+I focus on the technical side of GRC. I review logs, test hardening controls, verify configurations, and write clear, audit-ready documentation.
+
+I'm pursuing an M.S. in Cybersecurity & Information Assurance at Western Governors University, with graduation expected in May 2027.
+
+I hold active CompTIA CySA+, CompTIA PenTest+, and ISC2 CC certifications. I'm currently working toward CompTIA SecurityX.
 
 ---
 
