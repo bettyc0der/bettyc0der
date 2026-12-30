@@ -83,13 +83,16 @@ I hold active CompTIA CySA+, CompTIA PenTest+, and ISC2 CC certifications. I'm c
 
 ---
 
-## 🏅 Certifications
+## 🏅 Certifications & Training
 
 <div align="center">
 
 ![CySA+](https://img.shields.io/badge/CompTIA_CySA%2B-CERTIFIED-435844?style=for-the-badge&logo=comptia&logoColor=F3E3BE)
 ![ISC2 CC](https://img.shields.io/badge/ISC%C2%B2_CC-CERTIFIED-5F735B?style=for-the-badge&logo=isc2&logoColor=F3E3BE)
 ![PenTest+](https://img.shields.io/badge/PenTest%2B-CERTIFIED-D8B35C?style=for-the-badge&logo=comptia&logoColor=2B2118)
+
+**CompTIA PenTest+ — Governance, Risk, & Compliance**  
+Western Governors University · Certificate of Completion · August 2026
 
 </div>
 
