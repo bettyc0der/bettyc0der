@@ -1,8 +1,6 @@
 <div align="center">
 
-![BettyCoder animated cybersecurity banner](assets/download.gif)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=27&duration=3000&pause=1000&color=435844&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+BettyCoder+%F0%9F%91%8B;CySA%2B+Certified+Cybersecurity+Analyst;Cybersecurity+%7C+SOC+%7C+Investigation;Code+Secure.+Stay+Curious.)](https://git.io/typing-svg)
+![@bettyc0der — Governance, Risk & Compliance (GRC) | Control Verification | Access Governance & Technical Documentation](assets/download.gif)
 
 ### Find Me Online
 
@@ -69,13 +67,11 @@ OSINT references and practical investigation resources for research and security
 </tr>
 </table>
 
-> GitHub places the native **Pinned repositories** section below a profile README and does not provide a setting to move it above the README. The featured project cards above mirror your important work at the top so visitors see it immediately.
-
 ---
 
-## 🔐 About BettyCoder
+## 🔐 About @bettyc0der
 
-Hey, I'm BettyCoder 👋
+Hey, I'm @bettyc0der 👋
 
 **Governance, Risk & Compliance (GRC) | Control Verification | Access Governance & Technical Documentation**
 
@@ -93,7 +89,7 @@ I hold active CompTIA CySA+, CompTIA PenTest+, and ISC2 CC certifications. I'm c
 
 ![CySA+](https://img.shields.io/badge/CompTIA_CySA%2B-CERTIFIED-435844?style=for-the-badge&logo=comptia&logoColor=F3E3BE)
 ![ISC2 CC](https://img.shields.io/badge/ISC%C2%B2_CC-CERTIFIED-5F735B?style=for-the-badge&logo=isc2&logoColor=F3E3BE)
-![PenTest+](https://img.shields.io/badge/PenTest%2B-IN_PROGRESS-D8B35C?style=for-the-badge&logo=comptia&logoColor=2B2118)
+![PenTest+](https://img.shields.io/badge/PenTest%2B-CERTIFIED-D8B35C?style=for-the-badge&logo=comptia&logoColor=2B2118)
 
 </div>
 
@@ -144,9 +140,9 @@ I hold active CompTIA CySA+, CompTIA PenTest+, and ISC2 CC certifications. I'm c
 | Platform | Profile |
 |---|---|
 | 🌐 Personal Cybersecurity Site | [cyber.charlottesalcedo.com](https://cyber.charlottesalcedo.com/) |
-| 🟩 Hack The Box | [BettyCoder HTB Profile](https://profile.hackthebox.com/profile/019d8634-67a7-71b7-8688-3f17313fa8ee?utm_medium=copy_url) |
+| 🟩 Hack The Box | [BettyC0der HTB Profile](https://profile.hackthebox.com/profile/019d8634-67a7-71b7-8688-3f17313fa8ee?utm_medium=copy_url) |
 | 🔴 TryHackMe | [BETTYC0DER](https://tryhackme.com/p/BETTYC0DER) |
-| 💼 LinkedIn | [BettyCoder](https://www.linkedin.com/in/bettycoder/) |
+| 💼 LinkedIn | [BettyC0der](https://www.linkedin.com/in/bettycoder/) |
 | 𝕏 X | [@bettyc0der](https://x.com/bettyc0der) |
 | ▶️ YouTube | [@bettyc0der](https://www.youtube.com/channel/UCxbBdFzCp9h0_z9vJfbCfTQ) |
 | 🐙 GitHub | [@bettyc0der](https://github.com/bettyc0der) |
