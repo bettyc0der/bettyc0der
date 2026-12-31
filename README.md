@@ -28,8 +28,6 @@ A lightweight WordPress security and privacy plugin built from a real before-and
 
 **Focus:** REST user enumeration, XML-RPC, author enumeration, fingerprint reduction.
 
-[![Open Repo](https://img.shields.io/badge/OPEN_REPO-WORDPRESS_HARDENING-435844?style=for-the-badge&logo=github&logoColor=F3E3BE)](https://github.com/bettyc0der/bettyc0der-wordpress-privacy-hardening)
-
 </td>
 <td width="50%" valign="top">
 
@@ -38,7 +36,17 @@ A cross-platform desktop calendar app built with Electron + React, featuring rem
 
 **Focus:** desktop app development, Electron, React, local storage, notifications.
 
-[![Open Repo](https://img.shields.io/badge/OPEN_REPO-Y2K_DESKCAL-5F735B?style=for-the-badge&logo=github&logoColor=F3E3BE)](https://github.com/bettyc0der/y2k-deskcal)
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="middle">
+
+[![Open Repo](https://img.shields.io/badge/GITHUB-OPEN_REPO-435844?style=for-the-badge&logo=github&logoColor=F3E3BE)](https://github.com/bettyc0der/bettyc0der-wordpress-privacy-hardening)
+
+</td>
+<td width="50%" align="left" valign="middle">
+
+[![Open Repo](https://img.shields.io/badge/GITHUB-OPEN_REPO-5F735B?style=for-the-badge&logo=github&logoColor=F3E3BE)](https://github.com/bettyc0der/y2k-deskcal)
 
 </td>
 </tr>
@@ -51,8 +59,6 @@ Hands-on PenTest+ notes, tool references, workflows, and exam-focused study mate
 
 **Focus:** recon, enumeration, scanning, exploitation, reporting.
 
-[![Open Repo](https://img.shields.io/badge/OPEN_REPO-PENTEST_STUDY_GUIDES-D8B35C?style=for-the-badge&logo=github&logoColor=2B2118)](https://github.com/bettyc0der/pentest-study-guides)
-
 </td>
 <td width="50%" valign="top">
 
@@ -61,7 +67,17 @@ OSINT references and practical investigation resources for research and security
 
 **Focus:** investigation, recon, public-source research.
 
-[![Open Repo](https://img.shields.io/badge/OPEN_REPO-OSINT_CHEAT_SHEET-2B2118?style=for-the-badge&logo=github&logoColor=F3E3BE)](https://github.com/bettyc0der/OSINT-Cheat-sheet)
+</td>
+</tr>
+<tr>
+<td width="50%" align="left" valign="middle">
+
+[![Open Repo](https://img.shields.io/badge/GITHUB-OPEN_REPO-D8B35C?style=for-the-badge&logo=github&logoColor=2B2118)](https://github.com/bettyc0der/pentest-study-guides)
+
+</td>
+<td width="50%" align="left" valign="middle">
+
+[![Open Repo](https://img.shields.io/badge/GITHUB-OPEN_REPO-2B2118?style=for-the-badge&logo=github&logoColor=F3E3BE)](https://github.com/bettyc0der/OSINT-Cheat-sheet)
 
 </td>
 </tr>
